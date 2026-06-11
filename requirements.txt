@@ -1,0 +1,12 @@
+dash
+ dash-bootstrap-components
+ pandas
+ numpy
+ plotly
+db-dtypes
+ scikit-learn
+ statsmodels
+ google-genai
+ xgboost
+python-dotenv
+gunicorn
