@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+final.json
+
+# Cloud deploy / local data artifacts
+*.zip
+*.parquet
+*.XPT
+*.csv
+*.ipynb
+brew update/
+LLCP2024XPT.zip
+LLCP2024.XPT
+LLCP2024.parquet

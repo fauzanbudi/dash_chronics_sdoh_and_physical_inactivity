@@ -1,0 +1,18 @@
+.git
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.env
+nohup.out
+*.ipynb
+*.zip
+*.parquet
+*.XPT
+*.csv
+brew update/
+LLCP2024XPT.zip
+LLCP2024.XPT
+LLCP2024.parquet
